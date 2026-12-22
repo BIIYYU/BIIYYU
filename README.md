@@ -66,3 +66,86 @@ MySQL              ██████████████████░░ 
 React              ████████████████░░░░  80%
 SQL Server         ████████████████░░░░  80%
 Git & DevOps       ██████████████░░░░░░  72%
+```
+
+---
+
+## 💼 Work Experience
+
+**🏢 PT Pulau Sambu — Fullstack Web Developer** ![](https://img.shields.io/badge/2020_–_Present-00d4ff?style=flat-square&labelColor=0d1117)
+
+- Developing internal company web applications & enterprise systems
+- Building database systems using PostgreSQL and SQL Server
+- Creating web dashboards for operational monitoring & analytics
+- Maintaining and improving company web infrastructure
+
+**🚀 Freelance Web Developer** ![](https://img.shields.io/badge/Ongoing-4a6cf7?style=flat-square&labelColor=0d1117)
+
+- UMKM business websites & e-commerce solutions
+- Midwife clinic management systems
+- Company profile websites with modern design
+- Landing pages & custom web applications
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Tech Stack | Description |
+|---------|-----------|-------------|
+| 🏢 **Enterprise Dashboard** | PHP · PostgreSQL · CodeIgniter | Internal monitoring & analytics dashboard |
+| 🏥 **Clinic Management** | PHP · MySQL · CodeIgniter | Patient records & appointment system |
+| 🛍️ **UMKM Website** | React · PHP | Business website with product catalog |
+| 🌐 **Company Profiles** | HTML · CSS · JavaScript | Modern responsive company websites |
+
+---
+
+## 📈 GitHub Analytics
+
+<div align="center">
+
+<img height="175" src="https://readme-stats-biiyu.vercel.app/api?username=BIIYYU&show_icons=true&count_private=true&theme=github_dark&border_color=30363d&bg_color=0d1117&title_color=60a5fa&icon_color=60a5fa&text_color=c9d1d9&ring_color=60a5fa&cache_seconds=1800" />
+&nbsp;
+<img height="175" src="https://readme-stats-biiyu.vercel.app/api/top-langs/?username=BIIYYU&layout=compact&theme=github_dark&border_color=30363d&bg_color=0d1117&title_color=60a5fa&text_color=c9d1d9&langs_count=8&cache_seconds=1800" />
+
+<br/><br/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=BIIYYU&bg_color=0d1117&color=39d353&line=39d353&point=39d353&area=true&area_color=39d353&hide_border=true&radius=6" alt="BIIYYU Contributions" />
+
+</div>
+
+---
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=BIIYYU&theme=algolia&no-frame=true&no-bg=true&column=7&margin-w=6&margin-h=6" />
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BIIYYU/BIIYYU/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BIIYYU/BIIYYU/output/github-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/BIIYYU/BIIYYU/output/github-snake-dark.svg" />
+</picture>
+
+</div>
+
+---
+
+<div align="center">
+
+*"First, solve the problem. Then, write the code."* — John Johnson
+
+### 🤝 Let's Connect & Build Something Amazing!
+
+<a href="https://github.com/BIIYYU"><img src="https://img.shields.io/badge/GitHub-BIIYYU-0d1117?style=for-the-badge&logo=github&logoColor=white&labelColor=161b22" /></a>
+<a href="mailto:abiyyu.aqil@email.com"><img src="https://img.shields.io/badge/Email_Me-abiyyu.aqil@email.com-60a5fa?style=for-the-badge&logo=gmail&logoColor=white&labelColor=161b22" /></a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a6b9a,40:0d2d5e,70:0a1628,100:0d1117&height=120&section=footer" width="100%" />
+
+</div>
