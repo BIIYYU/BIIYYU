@@ -81,7 +81,7 @@ function gambar({ totalContributions, weeks }, tema) {
   tema.level.forEach((warna, i) => { isi += `<rect x="${xLeg + 28 + i * LANGKAH}" y="${yLeg}" width="${SEL}" height="${SEL}" rx="2" fill="${warna}"/>`; });
   isi += `<text x="${xLeg + 28 + 5 * LANGKAH + 2}" y="${yLeg + 9}" ${font} font-size="10" fill="${tema.teks}">More</text>`;
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${lebar}" height="${tinggi}" viewBox="0 0 ${lebar} ${tinggi}" role="img" aria-label="${totalContributions} contributions in the last year">${isi}</svg>\n`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${lebar}" height="${tinggi}" viewBox="0 0 ${lebar} ${tinggi}" role="img" aria-label="${totalContributions} contributions in the last year"><!-- sumber: ${process.env.TOKEN_PRIBADI === 'true' ? 'token pribadi' : 'token bawaan'} -->${isi}</svg>\n`;
 }
 
 const data = await ambil();
