@@ -123,14 +123,14 @@ Git & DevOps       ██████████████░░░░░░ 
 
 ---
 
-## 🐍 Contribution Snake
+## 📊 Contributions
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BIIYYU/BIIYYU/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BIIYYU/BIIYYU/output/github-snake.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/BIIYYU/BIIYYU/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BIIYYU/BIIYYU/output/contributions-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BIIYYU/BIIYYU/output/contributions.svg" />
+  <img alt="Contribution calendar" src="https://raw.githubusercontent.com/BIIYYU/BIIYYU/output/contributions-dark.svg" />
 </picture>
 
 </div>

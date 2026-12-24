@@ -1,0 +1,37 @@
+name: Generate Contribution Calendar
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"   # update tiap 12 jam
+  workflow_dispatch:          # tombol "Run workflow" manual
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      # PROFILE_TOKEN = token pribadi (scope read:user) agar kontribusi repo privat ikut terhitung.
+      # Kalau secret itu belum dibuat, dipakai token bawaan dan hanya kontribusi publik yang tampil.
+      - name: Buat gambar kalender
+        run: node .github/scripts/kalender.mjs
+        env:
+          GH_USER: BIIYYU
+          GH_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+
+      - uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
