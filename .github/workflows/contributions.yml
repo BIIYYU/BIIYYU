@@ -28,6 +28,7 @@ jobs:
         env:
           GH_USER: BIIYYU
           GH_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+          TOKEN_PRIBADI: ${{ secrets.PROFILE_TOKEN != '' }}
 
       - uses: crazy-max/ghaction-github-pages@v3.1.0
         with:

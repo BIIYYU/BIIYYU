@@ -88,4 +88,5 @@ const data = await ambil();
 mkdirSync('dist', { recursive: true });
 writeFileSync('dist/contributions.svg', gambar(data, TEMA.light));
 writeFileSync('dist/contributions-dark.svg', gambar(data, TEMA.dark));
+console.log(`Token: ${process.env.TOKEN_PRIBADI === 'true' ? 'PROFILE_TOKEN (pribadi)' : 'bawaan GitHub Actions, hanya kontribusi publik'}`);
 console.log(`${USER}: ${data.totalContributions} kontribusi, ${data.weeks.length} minggu`);
